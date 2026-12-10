@@ -162,163 +162,166 @@ export function WelcomePopup({ isOpen, onEnter }: WelcomePopupProps) {
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
 
-            {/* Card Content — generous bottom clearance so the twin velvet ring boxes shine clearly */}
-            <div className="relative z-20 flex flex-col items-center text-center px-5 pt-9 pb-28 sm:px-8 sm:pt-11 sm:pb-36">
-              {/* TOP COUPLE: Bride's Name First — guaranteed single-line */}
-              <motion.div
-                initial={{ opacity: 0, y: -14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-                className="w-full"
-              >
-                <p className="font-display font-semibold text-[#3A0E21] text-[clamp(1.12rem,4.7vw,1.5rem)] leading-tight whitespace-nowrap">
-                  {coupleOne.brideName}
-                </p>
-                <p className="mt-0.5 font-display italic font-medium text-[#7C2B48] text-[clamp(0.96rem,4vw,1.25rem)] leading-tight whitespace-nowrap">
-                  &amp; {coupleOne.groomName}
-                </p>
-              </motion.div>
-
-              {/* Delicate Gold Separator */}
-              <motion.div
-                initial={{ scaleX: 0, opacity: 0 }}
-                animate={{ scaleX: 1, opacity: 1 }}
-                transition={{ duration: 0.75, delay: 0.28 }}
-                className="my-3.5 sm:my-4 flex items-center justify-center gap-2.5 w-36"
-              >
-                <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#B88930]/70" />
-                <span aria-hidden="true" className="text-[11px] text-[#B84C69]">
-                  ♥
-                </span>
-                <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#B88930]/70" />
-              </motion.div>
-
-              {/* CENTER FAIRYTALE ANNOUNCEMENT ("well... WE SAID Yes. to forever") */}
-              <div className="my-1">
-                <motion.p
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 0.32 }}
-                  className="font-display italic text-[clamp(1rem,4vw,1.3rem)] text-[#7C2B48] leading-none"
-                >
-                  well...
-                </motion.p>
-
-                <motion.p
-                  initial={{ opacity: 0, letterSpacing: '0.32em' }}
-                  animate={{ opacity: 1, letterSpacing: '0.2em' }}
-                  transition={{ duration: 0.85, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
-                  className="mt-2 font-display font-semibold text-[clamp(1.35rem,5.4vw,1.9rem)] text-[#3A0E21] leading-tight whitespace-nowrap"
-                >
-                  WE SAID
-                </motion.p>
-
+            {/* Soft top & bottom framing spacing so florals and twin ring boxes shine cleanly around the text panel */}
+            <div className="relative z-20 px-4 pt-12 pb-32 sm:px-6 sm:pt-14 sm:pb-40">
+              {/* Clean Translucent Ivory Parchment Inner Frame — guarantees 100% readability over watercolor artwork */}
+              <div className="relative flex flex-col items-center text-center rounded-2xl border border-[#C69538]/40 bg-[#FDF9F4]/92 px-4 py-5 sm:px-6 sm:py-7 shadow-[0_10px_32px_rgba(42,8,23,0.1)] backdrop-blur-[2px]">
+                {/* TOP COUPLE: Bold, High Contrast, Guaranteed Single-Line */}
                 <motion.div
-                  initial={{ opacity: 0, scale: 0.82 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.85, delay: 0.54, ease: [0.16, 1, 0.3, 1] }}
-                  className="relative inline-block"
+                  initial={{ opacity: 0, y: -12 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+                  className="w-full"
                 >
-                  <span className="block font-display italic font-semibold text-[clamp(3.3rem,14vw,4.9rem)] leading-[0.86] text-[#4A1128] drop-shadow-[0_2px_10px_rgba(198,149,56,0.22)]">
-                    Yes.
-                  </span>
-
-                  {/* Hand-drawn fairytale calligraphic swoosh animating underneath "Yes." */}
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 180 22"
-                    className="mx-auto -mt-1 h-4 w-32 sm:w-40 text-[#B88930]"
-                  >
-                    <motion.path
-                      d="M 10 14 Q 65 2, 118 11 T 170 7"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                      initial={{ pathLength: 0, opacity: 0 }}
-                      animate={{ pathLength: 1, opacity: 0.9 }}
-                      transition={{ duration: 1.05, delay: 0.72, ease: [0.16, 1, 0.3, 1] }}
-                    />
-                  </svg>
+                  <p className="font-display font-bold text-[#2A0817] text-[clamp(1.18rem,4.8vw,1.55rem)] leading-tight whitespace-nowrap">
+                    {coupleOne.brideName}
+                  </p>
+                  <p className="mt-0.5 font-display font-bold text-[#5C1534] text-[clamp(1rem,4.1vw,1.28rem)] leading-tight whitespace-nowrap">
+                    &amp; {coupleOne.groomName}
+                  </p>
                 </motion.div>
 
-                <motion.p
-                  initial={{ opacity: 0, y: 8 }}
+                {/* Delicate Gold Separator */}
+                <motion.div
+                  initial={{ scaleX: 0, opacity: 0 }}
+                  animate={{ scaleX: 1, opacity: 1 }}
+                  transition={{ duration: 0.75, delay: 0.28 }}
+                  className="my-3 sm:my-3.5 flex items-center justify-center gap-2.5 w-36"
+                >
+                  <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#B88930]/80" />
+                  <span aria-hidden="true" className="text-[11px] text-[#9E2A4B]">
+                    ♥
+                  </span>
+                  <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#B88930]/80" />
+                </motion.div>
+
+                {/* CENTER FAIRYTALE ANNOUNCEMENT ("well... WE SAID Yes. to forever") */}
+                <div>
+                  <motion.p
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 0.32 }}
+                    className="font-display italic font-semibold text-[clamp(1rem,3.9vw,1.28rem)] text-[#6B1D3D] leading-none"
+                  >
+                    well...
+                  </motion.p>
+
+                  <motion.p
+                    initial={{ opacity: 0, letterSpacing: '0.3em' }}
+                    animate={{ opacity: 1, letterSpacing: '0.2em' }}
+                    transition={{ duration: 0.85, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
+                    className="mt-1.5 font-display font-bold text-[clamp(1.3rem,5.2vw,1.8rem)] text-[#2A0817] leading-tight whitespace-nowrap"
+                  >
+                    WE SAID
+                  </motion.p>
+
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.84 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.85, delay: 0.54, ease: [0.16, 1, 0.3, 1] }}
+                    className="relative inline-block"
+                  >
+                    <span className="block font-display italic font-bold text-[clamp(2.9rem,12.5vw,4.35rem)] leading-[0.88] text-[#3F0C22]">
+                      Yes.
+                    </span>
+
+                    {/* Hand-drawn fairytale calligraphic swoosh animating underneath "Yes." */}
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 180 22"
+                      className="mx-auto -mt-1 h-4 w-28 sm:w-36 text-[#B88930]"
+                    >
+                      <motion.path
+                        d="M 10 14 Q 65 2, 118 11 T 170 7"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        initial={{ pathLength: 0, opacity: 0 }}
+                        animate={{ pathLength: 1, opacity: 0.95 }}
+                        transition={{ duration: 1.05, delay: 0.72, ease: [0.16, 1, 0.3, 1] }}
+                      />
+                    </svg>
+                  </motion.div>
+
+                  <motion.p
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.65, delay: 0.78 }}
+                    className="mt-0.5 font-display italic font-semibold text-[clamp(1rem,3.9vw,1.28rem)] tracking-[0.06em] text-[#5C1534] whitespace-nowrap"
+                  >
+                    to forever
+                  </motion.p>
+                </div>
+
+                {/* Delicate Gold Separator */}
+                <motion.div
+                  initial={{ scaleX: 0, opacity: 0 }}
+                  animate={{ scaleX: 1, opacity: 1 }}
+                  transition={{ duration: 0.75, delay: 0.82 }}
+                  className="my-3 sm:my-3.5 flex items-center justify-center gap-2.5 w-36"
+                >
+                  <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#B88930]/80" />
+                  <span aria-hidden="true" className="text-[11px] text-[#9E2A4B]">
+                    ♥
+                  </span>
+                  <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#B88930]/80" />
+                </motion.div>
+
+                {/* BOTTOM COUPLE: Bold, High Contrast, Guaranteed Single-Line */}
+                <motion.div
+                  initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.65, delay: 0.78 }}
-                  className="mt-0.5 font-display italic text-[clamp(1.05rem,4.1vw,1.32rem)] tracking-[0.06em] text-[#6E2640] whitespace-nowrap"
+                  transition={{ duration: 0.7, delay: 0.88, ease: [0.16, 1, 0.3, 1] }}
+                  className="w-full"
                 >
-                  to forever
-                </motion.p>
+                  <p className="font-display font-bold text-[#2A0817] text-[clamp(1.18rem,4.8vw,1.55rem)] leading-tight whitespace-nowrap">
+                    {coupleTwo.brideName}
+                  </p>
+                  <p className="mt-0.5 font-display font-bold text-[#5C1534] text-[clamp(1rem,4.1vw,1.28rem)] leading-tight whitespace-nowrap">
+                    &amp; {coupleTwo.groomName}
+                  </p>
+                </motion.div>
+
+                {/* Enchanted Fairytale Invitation Button */}
+                <motion.div
+                  initial={{ opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.75, delay: 1.02, ease: [0.16, 1, 0.3, 1] }}
+                  className="mt-4 sm:mt-5 flex flex-col items-center"
+                >
+                  <motion.button
+                    type="button"
+                    onClick={onEnter}
+                    whileHover={{ scale: 1.03, y: -1 }}
+                    whileTap={{ scale: 0.97 }}
+                    className="group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full border border-[#DFB55B]/85 bg-gradient-to-r from-[#3F0C22] via-[#5C1534] to-[#3F0C22] px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide text-[#FDF6EA] shadow-[0_10px_28px_rgba(63,12,34,0.35)] transition-shadow hover:shadow-[0_14px_34px_rgba(198,149,56,0.45)] cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9E7120]"
+                  >
+                    {/* Animated fairytale golden shimmer sweep */}
+                    <motion.span
+                      aria-hidden="true"
+                      animate={{ x: ['-120%', '220%'] }}
+                      transition={{
+                        duration: 3.2,
+                        repeat: Infinity,
+                        repeatDelay: 1.8,
+                        ease: 'easeInOut',
+                      }}
+                      className="pointer-events-none absolute inset-y-0 left-0 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-[#F6E2A8]/35 to-transparent"
+                    />
+                    <MailOpen className="relative h-4 w-4 text-[#F0D28B] shrink-0" aria-hidden="true" />
+                    <span className="relative">Open Our Invitation</span>
+                    <ArrowRight
+                      className="relative h-4 w-4 text-[#F0D28B] shrink-0 transition-transform duration-200 group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
+                  </motion.button>
+
+                  <p className="mt-2.5 text-[11px] sm:text-xs font-semibold text-[#4A1128] whitespace-nowrap">
+                    23 January 2027 · Step inside for full details
+                  </p>
+                </motion.div>
               </div>
-
-              {/* Delicate Gold Separator */}
-              <motion.div
-                initial={{ scaleX: 0, opacity: 0 }}
-                animate={{ scaleX: 1, opacity: 1 }}
-                transition={{ duration: 0.75, delay: 0.82 }}
-                className="my-3.5 sm:my-4 flex items-center justify-center gap-2.5 w-36"
-              >
-                <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#B88930]/70" />
-                <span aria-hidden="true" className="text-[11px] text-[#B84C69]">
-                  ♥
-                </span>
-                <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#B88930]/70" />
-              </motion.div>
-
-              {/* BOTTOM COUPLE: Bride's Name First — guaranteed single-line */}
-              <motion.div
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.88, ease: [0.16, 1, 0.3, 1] }}
-                className="w-full"
-              >
-                <p className="font-display font-semibold text-[#3A0E21] text-[clamp(1.12rem,4.7vw,1.5rem)] leading-tight whitespace-nowrap">
-                  {coupleTwo.brideName}
-                </p>
-                <p className="mt-0.5 font-display italic font-medium text-[#7C2B48] text-[clamp(0.96rem,4vw,1.25rem)] leading-tight whitespace-nowrap">
-                  &amp; {coupleTwo.groomName}
-                </p>
-              </motion.div>
-
-              {/* Enchanted Fairytale Invitation Button */}
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.75, delay: 1.02, ease: [0.16, 1, 0.3, 1] }}
-                className="mt-5 sm:mt-6 flex flex-col items-center"
-              >
-                <motion.button
-                  type="button"
-                  onClick={onEnter}
-                  whileHover={{ scale: 1.03, y: -1 }}
-                  whileTap={{ scale: 0.97 }}
-                  className="group relative inline-flex items-center gap-2.5 overflow-hidden rounded-full border border-[#DFB55B]/80 bg-gradient-to-r from-[#4A1128] via-[#621936] to-[#4A1128] px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide text-[#FDF6EA] shadow-[0_10px_28px_rgba(74,17,40,0.35)] transition-shadow hover:shadow-[0_14px_34px_rgba(198,149,56,0.4)] cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9E7120]"
-                >
-                  {/* Animated fairytale golden shimmer sweep */}
-                  <motion.span
-                    aria-hidden="true"
-                    animate={{ x: ['-120%', '220%'] }}
-                    transition={{
-                      duration: 3.2,
-                      repeat: Infinity,
-                      repeatDelay: 1.8,
-                      ease: 'easeInOut',
-                    }}
-                    className="pointer-events-none absolute inset-y-0 left-0 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-[#F6E2A8]/35 to-transparent"
-                  />
-                  <MailOpen className="relative h-4 w-4 text-[#F0D28B] shrink-0" aria-hidden="true" />
-                  <span className="relative">Open Our Invitation</span>
-                  <ArrowRight
-                    className="relative h-4 w-4 text-[#F0D28B] shrink-0 transition-transform duration-200 group-hover:translate-x-1"
-                    aria-hidden="true"
-                  />
-                </motion.button>
-
-                <p className="mt-2.5 text-[11px] sm:text-xs text-[#6E3B4E] whitespace-nowrap">
-                  Step inside for 23 January 2027 celebration details
-                </p>
-              </motion.div>
             </div>
           </motion.div>
         </motion.div>
