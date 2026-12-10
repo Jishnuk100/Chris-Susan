@@ -2,12 +2,14 @@ import bannerRingsImg from '../assets/images/banner_two_golden_rings_17969328019
 import coupleChrisImg from '../assets/images/couple_chris_binzon_1796929638312.jpg';
 import coupleCarolImg from '../assets/images/couple_carol_abilit_1796929640769.jpg';
 import venueSanctuaryImg from '../assets/images/venue_sanctuary_kerala_1796929642178.jpg';
+import popupFloralImg from '../assets/images/popup_fairytale_floral_1796937373482.jpg';
 
 export const ASSETS = {
   bannerArch: bannerRingsImg,
   coupleChris: coupleChrisImg,
   coupleCarol: coupleCarolImg,
   venueSanctuary: venueSanctuaryImg,
+  popupFloral: popupFloralImg,
   familyPortrait: '/assets/aistudio/image_4d33c6b9.png',
 };
 

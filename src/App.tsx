@@ -12,8 +12,10 @@ import { MapDirectionsSection } from './components/MapDirectionsSection';
 import { FooterBlessing } from './components/FooterBlessing';
 import { BottomProgressBar } from './components/BottomProgressBar';
 import { LightboxImage, LightboxModal } from './components/LightboxModal';
+import { WelcomePopup } from './components/WelcomePopup';
 
 export default function App() {
+  const [showWelcome, setShowWelcome] = useState(true);
   const [lightboxImage, setLightboxImage] = useState<LightboxImage | null>(null);
   const [blessingBurstKey, setBlessingBurstKey] = useState(0);
 
@@ -21,10 +23,16 @@ export default function App() {
     setLightboxImage({ src, title, caption });
   };
 
+  const handleEnterInvitation = () => {
+    setShowWelcome(false);
+    setBlessingBurstKey((k) => k + 1);
+  };
+
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative min-h-screen bg-[#150710] text-[#FCF9F4] overflow-x-clip">
         <EnchantedParticles blessingBurstKey={blessingBurstKey} />
+        <WelcomePopup isOpen={showWelcome} onEnter={handleEnterInvitation} />
         <TopNav />
 
         <main>
