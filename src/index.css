@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-velvet-950: #150710;
+  --color-velvet-900: #220B19;
+  --color-velvet-800: #361227;
+  --color-velvet-700: #4F1A38;
+  --color-ivory-50: #FCF9F4;
+  --color-ivory-100: #F6EFE6;
+  --color-ivory-200: #E9DDD0;
+  --color-gold-300: #F0D28B;
+  --color-gold-400: #DFB55B;
+  --color-gold-500: #C69538;
+  --color-gold-600: #9E7120;
+  --color-blush-300: #F5C6CE;
+  --color-butter-300: #F4E2A1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #150710;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Fantasy ambient animations — strictly GPU compositor properties */
+@keyframes floatFirefly {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0.2;
+  }
+  35% {
+    transform: translate3d(18px, -28px, 0) scale(1.2);
+    opacity: 0.9;
+  }
+  70% {
+    transform: translate3d(-14px, -52px, 0) scale(0.95);
+    opacity: 0.55;
+  }
+}
+
+@keyframes driftPetal {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(42px, 108vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmerGold {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes orbitSlow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitReverse {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes marqueeRibbon {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-firefly {
+  animation: floatFirefly var(--duration, 8s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform, opacity;
+}
+
+.animate-petal {
+  animation: driftPetal var(--duration, 16s) linear infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform, opacity;
+}
+
+.animate-shimmer-gold {
+  animation: shimmerGold 5s ease-in-out infinite;
+}
+
+.animate-orbit-slow {
+  animation: orbitSlow 52s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: orbitReverse 68s linear infinite;
+}
+
+.animate-marquee {
+  animation: marqueeRibbon 34s linear infinite;
+  will-change: transform;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Ornamental gold gradient text utility */
+.text-gold-foil {
+  background: linear-gradient(135deg, #F6E2A8 0%, #DFB55B 45%, #FFF1C9 72%, #C69538 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-firefly,
+  .animate-petal,
+  .animate-shimmer-gold,
+  .animate-orbit-slow,
+  .animate-orbit-reverse,
+  .animate-marquee {
+    animation: none !important;
+  }
+}

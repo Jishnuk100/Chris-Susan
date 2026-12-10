@@ -1,0 +1,5 @@
+{
+  "name": "Hello World",
+  "description": "A simple Hello World web page served with Vite.",
+  "requestFramePermissions": []
+}
