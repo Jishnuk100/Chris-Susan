@@ -62,7 +62,7 @@ export function FamilyPortraitSection({ onOpenLightbox }: FamilyPortraitSectionP
             With Love &amp; Gratitude · Bride&apos;s Family
           </p>
           <h2 className="mt-2 font-display text-[clamp(2.2rem,4.6vw,3.7rem)] font-semibold text-[#280D1B] text-balance">
-            The Kochumackel Family Portrait
+            Our Roots, Our Home
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#5C3649] leading-relaxed">
             Gathered beneath a wreath of blossoms and candlelight—cherishing every loved one
