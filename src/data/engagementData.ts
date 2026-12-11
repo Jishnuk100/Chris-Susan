@@ -1,6 +1,6 @@
 import bannerRingsImg from '../assets/images/banner_two_golden_rings_1796932801995.jpg';
 import coupleChrisImg from '../assets/images/couple_chris_binzon_portrait_1797023583032.jpg';
-import coupleCarolImg from '../assets/images/couple_carol_abilit_1796929640769.jpg';
+import coupleCarolImg from '../assets/images/couple_carol_abilit_portrait_1797023796048.jpg';
 import venueSanctuaryImg from '../assets/images/venue_sanctuary_kerala_1796929642178.jpg';
 import popupFloralImg from '../assets/images/popup_fairytale_floral_1796937373482.jpg';
 
@@ -66,7 +66,7 @@ export const COUPLES: [CoupleProfile, CoupleProfile] = [
     accentTheme: 'buttercup',
     image: ASSETS.coupleCarol,
     imageAlt:
-      'Fairytale storybook portrait of Dr. Carol Susan Joe in a champagne buttercup lace gown walking hand in hand with Abilit Joshy along a lantern-lit garden terrace',
+      'Watercolor portrait of Dr. Carol Susan Joe in a rose-pink floral gown holding arms with Abilit Joshy in a tailored grey three-piece suit beneath a pastel floral arch',
     groomFather: 'Mr. Joshy Joseph',
     groomMother: 'Mrs. Usha Joshy',
     groomSiblingLabel: 'Brother to',
