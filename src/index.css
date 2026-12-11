@@ -22,7 +22,7 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
-    background-color: #150710;
+    background-color: #F7E8EE;
   }
 
   h1, h2, h3, .font-display {
@@ -134,9 +134,9 @@
   text-wrap: balance;
 }
 
-/* Ornamental gold gradient text utility */
+/* Ornamental royal mulberry & burnished antique gold gradient text for light surfaces */
 .text-gold-foil {
-  background: linear-gradient(135deg, #F6E2A8 0%, #DFB55B 45%, #FFF1C9 72%, #C69538 100%);
+  background: linear-gradient(135deg, #4A1028 0%, #8C5B12 42%, #68193B 72%, #8F5E14 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

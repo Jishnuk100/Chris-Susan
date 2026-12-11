@@ -55,7 +55,7 @@ export function WelcomePopup({ isOpen, onEnter }: WelcomePopupProps) {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
           onClick={onEnter}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#12050C]/86 backdrop-blur-md p-3 sm:p-5 overflow-y-auto"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#3A1024]/58 backdrop-blur-md p-3 sm:p-5 overflow-y-auto"
         >
           {/* Enchanted Fairytale Invitation Card */}
           <motion.div

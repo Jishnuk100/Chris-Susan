@@ -45,7 +45,7 @@ export function EnchantedParticles({ blessingBurstKey }: EnchantedParticlesProps
         size: 9 + (i % 4) * 3,
         duration: `${16 + (i % 5) * 3}s`,
         delay: `${i * -2.2}s`,
-        tint: i % 3 === 0 ? '#F5C6CE' : i % 3 === 1 ? '#F4E2A1' : '#F6E2A8',
+        tint: i % 3 === 0 ? '#D8829E' : i % 3 === 1 ? '#D6A448' : '#C26C8B',
       })),
     []
   );
@@ -72,18 +72,18 @@ export function EnchantedParticles({ blessingBurstKey }: EnchantedParticlesProps
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 z-10 overflow-hidden"
     >
-      {/* Ambient Twilight Fireflies */}
+      {/* Ambient Golden Stardust Sparkles */}
       {fireflies.map((f) => (
         <span
           key={f.id}
-          className="animate-firefly absolute rounded-full bg-[#F6DC93]"
+          className="animate-firefly absolute rounded-full bg-[#D49D37]"
           style={
             {
               left: f.left,
               top: f.top,
               width: `${f.size}px`,
               height: `${f.size}px`,
-              boxShadow: '0 0 12px 3px rgba(240, 210, 139, 0.55)',
+              boxShadow: '0 0 10px 2px rgba(198, 149, 56, 0.45)',
               '--duration': f.duration,
               '--delay': f.delay,
             } as React.CSSProperties

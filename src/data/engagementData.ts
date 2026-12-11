@@ -1,4 +1,4 @@
-import bannerRingsImg from '../assets/images/banner_two_golden_rings_1796932801995.jpg';
+import bannerRingsImg from '../assets/images/banner_golden_rings_light_1797025064227.jpg';
 import coupleChrisImg from '../assets/images/couple_chris_binzon_portrait_1797023583032.jpg';
 import coupleCarolImg from '../assets/images/couple_carol_abilit_portrait_1797023796048.jpg';
 import venueSanctuaryImg from '../assets/images/venue_sanctuary_kerala_1796929642178.jpg';

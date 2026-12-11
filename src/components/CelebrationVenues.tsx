@@ -17,7 +17,7 @@ export function CelebrationVenues() {
     <section
       id="venues"
       ref={sectionRef}
-      className="relative overflow-hidden bg-[#150811] text-[#FCF9F4] py-24 sm:py-32 px-4 sm:px-6 lg:px-8"
+      className="relative overflow-hidden bg-[#F3E1E8] text-[#3A0C20] py-24 sm:py-32 px-4 sm:px-6 lg:px-8 border-y border-[#8C3F5E]/12"
     >
       <div className="relative z-20 mx-auto max-w-6xl">
         <motion.div
@@ -27,13 +27,13 @@ export function CelebrationVenues() {
           transition={{ duration: 0.75 }}
           className="mx-auto max-w-2xl text-center"
         >
-          <p className="text-xs sm:text-sm tracking-[0.22em] text-[#DFB55B] font-medium">
+          <p className="text-xs sm:text-sm tracking-[0.22em] text-[#8A5B12] font-semibold">
             The Celebration Day · {ENGAGEMENT_DATE_DISPLAY}
           </p>
-          <h2 className="mt-2 font-display text-[clamp(2.1rem,4.5vw,3.5rem)] font-semibold text-gold-foil text-balance">
+          <h2 className="mt-2 font-display text-[clamp(2.1rem,4.5vw,3.5rem)] font-bold text-gold-foil text-balance">
             Sanctuary &amp; Reception
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-[#E9DDD0]/80 leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-[#5C293E] leading-relaxed">
             Nestled in the verdant hills of Melukavumattom, Kottayam—join us as sacred vows
             are blessed and two joyful unions are celebrated together.
           </p>
@@ -45,9 +45,9 @@ export function CelebrationVenues() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.9 }}
-          className="relative mt-12 sm:mt-16 overflow-hidden rounded-3xl border border-[#DFB55B]/35 bg-[#220B19] shadow-2xl shadow-black/50"
+          className="relative mt-12 sm:mt-16 overflow-hidden rounded-3xl border border-[#C69538]/40 bg-[#FFFDFB] p-2 sm:p-3 shadow-xl shadow-[#4A1228]/12"
         >
-          <div className="relative aspect-[16/9] sm:aspect-[21/10] overflow-hidden">
+          <div className="relative aspect-[16/9] sm:aspect-[21/10] overflow-hidden rounded-2xl">
             <motion.img
               style={{ y: churchY, scale: churchScale }}
               src={ASSETS.venueSanctuary}
@@ -57,7 +57,7 @@ export function CelebrationVenues() {
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#150811] via-[#150811]/35 to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#220915]/90 via-[#220915]/30 to-transparent"
             />
 
             {/* Overlay caption over dark measured scrim */}
@@ -85,23 +85,32 @@ export function CelebrationVenues() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.75 }}
-            className="rounded-2xl border border-[#DFB55B]/25 bg-[#220B19]/85 p-7 sm:p-9"
+            className="rounded-2xl border border-[#B98298]/35 bg-[#FFFDFB]/92 p-7 sm:p-9 shadow-sm shadow-[#4A1228]/6"
           >
-            <div className="flex items-center justify-between text-xs tracking-[0.2em] text-[#F5C6CE] font-medium">
+            <div className="flex items-center justify-between text-xs tracking-[0.2em] text-[#8C2F53] font-semibold">
               <span>01. Betrothal Ceremony</span>
-              <Church className="h-5 w-5 text-[#DFB55B]" aria-hidden="true" />
+              <Church className="h-5 w-5 text-[#9E6B18]" aria-hidden="true" />
             </div>
-            <h3 className="mt-4 font-display text-3xl sm:text-4xl font-semibold text-[#FCF9F4]">
+            <h3 className="mt-4 font-display text-3xl sm:text-4xl font-bold text-[#360A1E]">
               St. Luke&apos;s CSI Church
             </h3>
-            <p className="mt-1.5 text-base font-medium text-[#F0D28B]">Caleyland</p>
-            <p className="mt-4 text-sm sm:text-base text-[#E9DDD0]/80 leading-relaxed">
+            <p className="mt-1.5 text-base font-semibold text-[#8A5B12]">Caleyland</p>
+            <p className="mt-4 text-sm sm:text-base text-[#522B3B] leading-relaxed">
               The solemn betrothal service uniting{' '}
-              <span className="text-[#FCF9F4] whitespace-nowrap">Dr. Chris Susan Joe</span> &amp;{' '}
-              <span className="text-[#FCF9F4] whitespace-nowrap">Binzon P Thomas</span> and{' '}
-              <span className="text-[#FCF9F4] whitespace-nowrap">Dr. Carol Susan Joe</span> &amp;{' '}
-              <span className="text-[#FCF9F4] whitespace-nowrap">Abilit Joshy</span> before God,
-              family, and congregation.
+              <span className="text-[#2E0A19] font-semibold whitespace-nowrap">
+                Dr. Chris Susan Joe
+              </span>{' '}
+              &amp;{' '}
+              <span className="text-[#2E0A19] font-semibold whitespace-nowrap">
+                Binzon P Thomas
+              </span>{' '}
+              and{' '}
+              <span className="text-[#2E0A19] font-semibold whitespace-nowrap">
+                Dr. Carol Susan Joe
+              </span>{' '}
+              &amp;{' '}
+              <span className="text-[#2E0A19] font-semibold whitespace-nowrap">Abilit Joshy</span>{' '}
+              before God, family, and congregation.
             </p>
           </motion.div>
 
@@ -110,17 +119,17 @@ export function CelebrationVenues() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.75, delay: 0.1 }}
-            className="rounded-2xl border border-[#DFB55B]/25 bg-[#220B19]/85 p-7 sm:p-9"
+            className="rounded-2xl border border-[#B98298]/35 bg-[#FFFDFB]/92 p-7 sm:p-9 shadow-sm shadow-[#4A1228]/6"
           >
-            <div className="flex items-center justify-between text-xs tracking-[0.2em] text-[#F4E2A1] font-medium">
+            <div className="flex items-center justify-between text-xs tracking-[0.2em] text-[#8A5B12] font-semibold">
               <span>02. Engagement Reception</span>
-              <UtensilsCrossed className="h-5 w-5 text-[#DFB55B]" aria-hidden="true" />
+              <UtensilsCrossed className="h-5 w-5 text-[#9E6B18]" aria-hidden="true" />
             </div>
-            <h3 className="mt-4 font-display text-3xl sm:text-4xl font-semibold text-[#FCF9F4]">
+            <h3 className="mt-4 font-display text-3xl sm:text-4xl font-bold text-[#360A1E]">
               HRDT Centre
             </h3>
-            <p className="mt-1.5 text-base font-medium text-[#F0D28B]">Melukavumattom</p>
-            <p className="mt-4 text-sm sm:text-base text-[#E9DDD0]/80 leading-relaxed">
+            <p className="mt-1.5 text-base font-semibold text-[#8A5B12]">Melukavumattom</p>
+            <p className="mt-4 text-sm sm:text-base text-[#522B3B] leading-relaxed">
               Following the church ceremony, gather with the Kochumackel, Thannimundackel, and
               Kurinjamkulam families for joyous congratulations, portraits, and a festive
               celebration banquet.

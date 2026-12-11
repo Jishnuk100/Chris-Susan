@@ -30,7 +30,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen bg-[#150710] text-[#FCF9F4] overflow-x-clip">
+      <div className="relative min-h-screen bg-[#F7E8EE] text-[#3A0C20] overflow-x-clip">
         <EnchantedParticles blessingBurstKey={blessingBurstKey} />
         <WelcomePopup isOpen={showWelcome} onEnter={handleEnterInvitation} />
         <TopNav />

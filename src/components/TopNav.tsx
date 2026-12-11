@@ -16,15 +16,15 @@ export function TopNav() {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-colors duration-300 ${
         scrolled
-          ? 'bg-[#150710]/90 backdrop-blur-md border-b border-[#DFB55B]/15'
-          : 'bg-gradient-to-b from-[#150710]/80 to-transparent'
+          ? 'bg-[#FCF5F8]/92 backdrop-blur-md border-b border-[#8C3F5E]/15 shadow-xs shadow-[#4A1228]/5'
+          : 'bg-gradient-to-b from-[#FAF0F4]/85 to-transparent'
       }`}
     >
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
         {/* Zone 1: Single-line brand wordmark */}
         <a
           href="#banner"
-          className="font-display text-lg sm:text-xl font-semibold tracking-wide text-[#F6E2A8] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#DFB55B]"
+          className="font-display text-lg sm:text-xl font-bold tracking-wide text-[#4A1228] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9E6B18]"
         >
           Chris &amp; Carol
         </a>
@@ -32,29 +32,29 @@ export function TopNav() {
         {/* Zone 2: 4 concise single-line text nav links */}
         <nav
           aria-label="Invitation sections"
-          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#E9DDD0]/85"
+          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#5C293E]"
         >
           <a
             href="#couples"
-            className="whitespace-nowrap shrink-0 hover:text-[#F6E2A8] transition-colors underline-offset-4 hover:underline"
+            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
             Couples
           </a>
           <a
             href="#family"
-            className="whitespace-nowrap shrink-0 hover:text-[#F6E2A8] transition-colors underline-offset-4 hover:underline"
+            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
             Family
           </a>
           <a
             href="#venues"
-            className="whitespace-nowrap shrink-0 hover:text-[#F6E2A8] transition-colors underline-offset-4 hover:underline"
+            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
             Venues
           </a>
           <a
             href="#directions"
-            className="whitespace-nowrap shrink-0 hover:text-[#F6E2A8] transition-colors underline-offset-4 hover:underline"
+            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
             Directions
           </a>
@@ -65,9 +65,9 @@ export function TopNav() {
           <button
             type="button"
             onClick={downloadCalendarInvite}
-            className="inline-flex items-center gap-2 rounded-lg bg-[#DFB55B] px-3.5 py-2 text-xs font-semibold text-[#180912] transition-transform duration-150 hover:bg-[#F0D28B] active:scale-95 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F0D28B]"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#4A1228] px-3.5 py-2 text-xs font-semibold text-[#FDF7F0] transition-all duration-150 hover:bg-[#611936] active:scale-95 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9E6B18]"
           >
-            <CalendarPlus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <CalendarPlus className="h-3.5 w-3.5 text-[#F0D28B] shrink-0" aria-hidden="true" />
             <span>Save Date</span>
           </button>
         </div>

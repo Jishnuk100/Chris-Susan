@@ -58,22 +58,22 @@ export function BottomProgressBar() {
       aria-label="Invitation reading progress"
       className="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[min(92vw,680px)] z-40"
     >
-      <div className="relative overflow-hidden rounded-xl border border-[#DFB55B]/30 bg-[#180812]/90 px-3.5 py-2.5 backdrop-blur-md shadow-xl shadow-black/50">
+      <div className="relative overflow-hidden rounded-xl border border-[#9E526F]/30 bg-[#FCF6F8]/92 px-3.5 py-2.5 backdrop-blur-md shadow-lg shadow-[#4A1228]/14">
         {/* Top row: chapter label + clickable chapter steps + percentage */}
         <div className="flex items-center justify-between gap-3 text-[11px] sm:text-xs">
           <div className="flex items-center gap-2 min-w-0">
-            <span className="font-semibold text-[#DFB55B] tabular-nums shrink-0">
+            <span className="font-semibold text-[#8A5B12] tabular-nums shrink-0">
               {currentChapter.number} / 0{SCROLL_CHAPTERS.length}
             </span>
-            <span aria-hidden="true" className="text-[#DFB55B]/45">
+            <span aria-hidden="true" className="text-[#8C3F5E]/50">
               ·
             </span>
-            <span className="truncate font-medium text-[#FCF9F4]">
+            <span className="truncate font-semibold text-[#3A0C20]">
               {currentChapter.title}
             </span>
           </div>
 
-          {/* Interactive chapter jump steps (compact on mobile, labelled hover on desktop) */}
+          {/* Interactive chapter jump steps */}
           <div className="flex items-center gap-1.5 shrink-0">
             {SCROLL_CHAPTERS.map((chapter, idx) => {
               const isActive = idx === activeIndex;
@@ -86,27 +86,27 @@ export function BottomProgressBar() {
                   title={chapter.title}
                   aria-label={`Jump to ${chapter.title}`}
                   aria-current={isActive ? 'step' : undefined}
-                  className={`h-2 rounded-full transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#F0D28B] ${
+                  className={`h-2 rounded-full transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9E6B18] ${
                     isActive
-                      ? 'w-5 bg-[#F0D28B]'
+                      ? 'w-5 bg-[#4A1228]'
                       : isPassed
-                        ? 'w-2 bg-[#DFB55B]/65 hover:bg-[#F0D28B]'
-                        : 'w-2 bg-[#E9DDD0]/25 hover:bg-[#DFB55B]/60'
+                        ? 'w-2 bg-[#9E6B18]/75 hover:bg-[#4A1228]'
+                        : 'w-2 bg-[#8C3F5E]/25 hover:bg-[#9E6B18]/70'
                   }`}
                 />
               );
             })}
-            <span className="ml-1.5 w-8 text-right font-medium text-[#E9DDD0]/80 tabular-nums">
+            <span className="ml-1.5 w-8 text-right font-semibold text-[#5C293E] tabular-nums">
               {percent}%
             </span>
           </div>
         </div>
 
-        {/* Modern GPU-accelerated Golden Progress Track */}
-        <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[#FCF9F4]/12">
+        {/* Modern GPU-accelerated Mulberry & Gold Progress Track */}
+        <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[#4A1228]/12">
           <motion.div
             style={{ scaleX: smoothProgress }}
-            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-[#F5C6CE] via-[#DFB55B] to-[#F4E2A1]"
+            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-[#8C2F53] via-[#C69538] to-[#4A1228]"
           />
         </div>
       </div>
