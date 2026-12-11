@@ -1,5 +1,5 @@
 import bannerRingsImg from '../assets/images/banner_two_golden_rings_1796932801995.jpg';
-import coupleChrisImg from '../assets/images/couple_chris_binzon_1796929638312.jpg';
+import coupleChrisImg from '../assets/images/couple_chris_binzon_portrait_1797023583032.jpg';
 import coupleCarolImg from '../assets/images/couple_carol_abilit_1796929640769.jpg';
 import venueSanctuaryImg from '../assets/images/venue_sanctuary_kerala_1796929642178.jpg';
 import popupFloralImg from '../assets/images/popup_fairytale_floral_1796937373482.jpg';
@@ -47,7 +47,7 @@ export const COUPLES: [CoupleProfile, CoupleProfile] = [
     accentTheme: 'blush',
     image: ASSETS.coupleChris,
     imageAlt:
-      'Fairytale storybook portrait of Dr. Chris Susan Joe in a blush floral lace gown holding hands with Binzon P Thomas beneath a candlelit floral arch',
+      'Watercolor portrait of Dr. Chris Susan Joe in a blush-pink floral gown beside Binzon P Thomas in a tailored grey three-piece suit beneath a pastel floral arch',
     groomFather: 'Mr. T P Thomas',
     groomMother: 'Mrs. Margret Thomas',
     groomSiblingLabel: 'Brother to',
