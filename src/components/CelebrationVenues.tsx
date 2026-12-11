@@ -121,7 +121,7 @@ export function CelebrationVenues() {
             </h3>
             <p className="mt-1.5 text-base font-medium text-[#F0D28B]">Melukavumattom</p>
             <p className="mt-4 text-sm sm:text-base text-[#E9DDD0]/80 leading-relaxed">
-              Following the church ceremony, gather with the Kochumackel, Thomas, and
+              Following the church ceremony, gather with the Kochumackel, Thannimundackel, and
               Kurinjamkulam families for joyous congratulations, portraits, and a festive
               celebration banquet.
             </p>

@@ -11,6 +11,7 @@ export const ASSETS = {
   venueSanctuary: venueSanctuaryImg,
   popupFloral: popupFloralImg,
   familyPortrait: '/assets/aistudio/image_4d33c6b9.png',
+  twinSisters: '/assets/aistudio/image_fcd26fa6.png',
 };
 
 export const ENGAGEMENT_DATE_ISO = '2027-01-23T10:30:00+05:30';
@@ -157,7 +158,7 @@ export interface ScrollChapter {
 export const SCROLL_CHAPTERS: ScrollChapter[] = [
   { id: 'banner', number: '01', title: 'The Twin Banner', shortTitle: 'Banner' },
   { id: 'countdown', number: '02', title: 'The Countdown', shortTitle: 'Countdown' },
-  { id: 'story', number: '03', title: 'Twin Promise & Scripture', shortTitle: 'Promise' },
+  { id: 'story', number: '03', title: 'The Twin Brides & Promise', shortTitle: 'Brides' },
   { id: 'couples', number: '04', title: 'The Two Couples', shortTitle: 'Couples' },
   { id: 'family', number: '05', title: 'Kochumackel Family', shortTitle: 'Family' },
   { id: 'venues', number: '06', title: 'Ceremony & Reception', shortTitle: 'Venues' },

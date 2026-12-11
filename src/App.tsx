@@ -42,8 +42,8 @@ export default function App() {
           {/* Scroll Chapter 2: Live Engagement Countdown immediately after the Banner */}
           <CountdownSection />
 
-          {/* Scroll Chapter 3: Twin Sisters Heartfelt Quote & Matching Wedding Bible Verses */}
-          <TwinStoryQuote />
+          {/* Scroll Chapter 3: Introducing the Twin Brides, Quote & Matching Wedding Bible Verses */}
+          <TwinStoryQuote onOpenLightbox={handleOpenLightbox} />
 
           {/* Scroll Chapter 4: The Two Betrothed Couples (Bride-first + Wonderful Fairytale Characters) */}
           <CouplesShowcase onOpenLightbox={handleOpenLightbox} />
