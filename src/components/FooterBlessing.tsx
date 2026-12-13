@@ -104,8 +104,8 @@ export function FooterBlessing({ onSendBlessing }: FooterBlessingProps) {
             <a href="#family" className="hover:text-[#360A1E] transition-colors">
               Family
             </a>
-            <a href="#directions" className="hover:text-[#360A1E] transition-colors">
-              Maps
+            <a href="#venues" className="hover:text-[#360A1E] transition-colors">
+              Venues &amp; Maps
             </a>
             <a
               href="#banner"

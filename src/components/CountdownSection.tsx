@@ -156,7 +156,7 @@ export function CountdownSection() {
             <span>Add 23 Jan 2027 to Calendar</span>
           </button>
           <a
-            href="#directions"
+            href="#venues"
             className="inline-flex items-center rounded-lg border border-[#8C3F5E]/40 bg-[#FFFDFB]/60 px-6 py-3 text-sm font-semibold text-[#4A1228] transition-colors hover:bg-[#FFFDFB] whitespace-nowrap"
           >
             View Venue Locations

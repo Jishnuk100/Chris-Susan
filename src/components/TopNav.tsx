@@ -35,6 +35,12 @@ export function TopNav() {
           className="hidden md:flex items-center gap-7 text-sm font-medium text-[#5C293E]"
         >
           <a
+            href="#story"
+            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
+          >
+            Our Brides
+          </a>
+          <a
             href="#couples"
             className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
@@ -50,13 +56,7 @@ export function TopNav() {
             href="#venues"
             className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
           >
-            Venues
-          </a>
-          <a
-            href="#directions"
-            className="whitespace-nowrap shrink-0 hover:text-[#3A0C20] transition-colors underline-offset-4 hover:underline"
-          >
-            Directions
+            Venues &amp; Maps
           </a>
         </nav>
 

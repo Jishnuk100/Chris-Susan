@@ -161,8 +161,7 @@ export const SCROLL_CHAPTERS: ScrollChapter[] = [
   { id: 'story', number: '03', title: 'The Twin Brides & Promise', shortTitle: 'Brides' },
   { id: 'couples', number: '04', title: 'The Two Couples', shortTitle: 'Couples' },
   { id: 'family', number: '05', title: 'Kochumackel Family', shortTitle: 'Family' },
-  { id: 'venues', number: '06', title: 'Ceremony & Reception', shortTitle: 'Venues' },
-  { id: 'directions', number: '07', title: 'Maps & Blessings', shortTitle: 'Directions' },
+  { id: 'venues', number: '06', title: 'Venues & Maps', shortTitle: 'Venues' },
 ];
 
 export function downloadCalendarInvite(): void {
