@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Maximize2 } from 'lucide-react';
-import { BRIDE_FAMILY, COUPLES, CoupleProfile } from '../data/engagementData';
+import { COUPLES, CoupleProfile } from '../data/engagementData';
 
 interface CouplesShowcaseProps {
   onOpenLightbox: (src: string, title: string, caption: string) => void;
@@ -84,25 +84,9 @@ function CoupleCard({
         </p>
       </div>
 
-      {/* Lineage & Family Details — every name cleanly aligned on its own single line */}
-      <div className={`mt-6 pt-6 border-t ${accentBorder} space-y-5 text-sm text-[#4D2436]`}>
+      {/* Groom's Family Details — every name cleanly aligned on its own single line */}
+      <div className={`mt-6 pt-6 border-t ${accentBorder} text-sm text-[#4D2436]`}>
         <div>
-          <p className="text-xs tracking-[0.16em] text-[#8A5B12] font-semibold">
-            Bride&apos;s Family
-          </p>
-          <p className="mt-1.5 text-xs text-[#6E3F53]">Daughter of</p>
-          <div className="mt-1 space-y-0.5 leading-snug">
-            <p className="text-[#2E0A19] font-semibold whitespace-nowrap">
-              {BRIDE_FAMILY.father}
-            </p>
-            <p className="text-[#2E0A19] font-semibold whitespace-nowrap">
-              &amp; {BRIDE_FAMILY.mother}
-            </p>
-          </div>
-          <p className="text-xs text-[#663A4D] mt-1.5">{BRIDE_FAMILY.fullAddress}</p>
-        </div>
-
-        <div className="pt-4 border-t border-[#C48BA0]/25">
           <p className="text-xs tracking-[0.16em] text-[#8A5B12] font-semibold">
             Groom&apos;s Family
           </p>
